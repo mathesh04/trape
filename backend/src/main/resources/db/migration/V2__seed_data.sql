@@ -1,6 +1,4 @@
--- Seed data: admin user, categories, sample products/variants/inventory
--- Default admin login: admin@trape.in / Admin@123   (CHANGE THIS after first login)
--- Default test customer: customer@trape.in / Test@123
+
 
 insert into users (id, email, password_hash, full_name, role) values
   ('00000000-0000-0000-0000-000000000001', 'admin@trape.in',
