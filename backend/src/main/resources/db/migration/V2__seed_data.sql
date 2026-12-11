@@ -1,5 +1,5 @@
 
-
+-- Seed data for users
 insert into users (id, email, password_hash, full_name, role) values
   ('00000000-0000-0000-0000-000000000001', 'admin@trape.in',
    '$2b$12$rlOISuLcZkkUjILj/9MxNOSGSPMiuzpvN9Bdxqw0uiLxOhl.Qx7a6',

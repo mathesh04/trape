@@ -1,3 +1,4 @@
+--deleting duplicate products
 delete from cart_items
 where variant_id in (
   select id from product_variants
